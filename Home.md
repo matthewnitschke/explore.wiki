@@ -1,5 +1,5 @@
 # Elements
-* [FileExplorer](file-explorer)
-  * [PathDisplay](path-display)
-  * [UpDirectoryButton](up-directory-button)
-  * [FileList](file-list)
+* [FileExplorer](FileExplorer)
+  * [PathDisplay](PathDisplay)
+  * [UpDirectoryButton](UpDirectoryButton)
+  * [FileList](FileList)
