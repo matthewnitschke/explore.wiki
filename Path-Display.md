@@ -28,6 +28,7 @@
     
     .element {
         border-right: solid 2px #000;
+        padding: 3px 5px;
     }
 }
 ```
